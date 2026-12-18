@@ -62,6 +62,28 @@ export default function WorkAndImpact() {
         </ScrollReveal>
       </section>
 
+      {/* Career Compass workbook */}
+      <section aria-labelledby="career-compass-title" className="mx-auto w-full max-w-4xl px-6 pt-10">
+        <div className="flex flex-col gap-6 rounded-3xl border border-gray-100 bg-white p-6 shadow-sm sm:flex-row sm:items-center sm:justify-between md:p-8">
+          <div className="max-w-xl">
+            <p className="mb-2 text-sm font-semibold text-brand-blue">Founding Edition 2026</p>
+            <h2 id="career-compass-title" className="mb-3 text-2xl font-bold text-brand-blue">
+              Beyond the Limits: The Career Compass
+            </h2>
+            <p className="leading-relaxed text-gray-600">
+              A practical workbook for students, graduates, and young people navigating career transitions.
+              Identify your strengths, explore your options, and build a 30-day action plan.
+            </p>
+          </div>
+          <a
+            href="https://selar.com/1h626775b0"
+            className="inline-flex w-full shrink-0 items-center justify-center rounded-md bg-brand-blue px-5 py-3 text-center font-semibold text-brand-white transition hover:bg-[#001a33] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue sm:w-auto"
+          >
+            Get the handbook
+          </a>
+        </div>
+      </section>
+
       {/* Key Projects & Achievements */}
       <section className="py-24 px-6 max-w-6xl mx-auto">
         <ScrollReveal delay={0}>
