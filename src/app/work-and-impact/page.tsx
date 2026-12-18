@@ -64,8 +64,18 @@ export default function WorkAndImpact() {
 
       {/* Career Compass workbook */}
       <section aria-labelledby="career-compass-title" className="mx-auto w-full max-w-4xl px-6 pt-10">
-        <div className="flex flex-col gap-6 rounded-3xl border border-gray-100 bg-white p-6 shadow-sm sm:flex-row sm:items-center sm:justify-between md:p-8">
-          <div className="max-w-xl">
+        <div className="grid items-center gap-6 rounded-3xl border border-gray-100 bg-white p-6 shadow-sm sm:grid-cols-[minmax(0,12rem)_minmax(0,1fr)] md:gap-8 md:p-8">
+          <div className="relative mx-auto aspect-square w-full max-w-56">
+            <Image
+              src="https://files.selar.co/product-images/2026/products/dr-detoun-ogwo3503987/beyond-the-limits-the-car-selar.com-6b0fea6ad3b9d.jpeg"
+              alt="Cover of Beyond the Limits: The Career Compass, Founding Edition 2026"
+              fill
+              unoptimized
+              referrerPolicy="no-referrer"
+              className="object-contain"
+            />
+          </div>
+          <div>
             <p className="mb-2 text-sm font-semibold text-brand-blue">Founding Edition 2026</p>
             <h2 id="career-compass-title" className="mb-3 text-2xl font-bold text-brand-blue">
               Beyond the Limits: The Career Compass
@@ -74,13 +84,13 @@ export default function WorkAndImpact() {
               A practical workbook for students, graduates, and young people navigating career transitions.
               Identify your strengths, explore your options, and build a 30-day action plan.
             </p>
+            <a
+              href="https://selar.com/1h626775b0"
+              className="mt-5 inline-flex w-full items-center justify-center rounded-md bg-brand-blue px-5 py-3 text-center font-semibold text-brand-white transition hover:bg-[#001a33] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue sm:w-auto"
+            >
+              Get the handbook
+            </a>
           </div>
-          <a
-            href="https://selar.com/1h626775b0"
-            className="inline-flex w-full shrink-0 items-center justify-center rounded-md bg-brand-blue px-5 py-3 text-center font-semibold text-brand-white transition hover:bg-[#001a33] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue sm:w-auto"
-          >
-            Get the handbook
-          </a>
         </div>
       </section>
 
