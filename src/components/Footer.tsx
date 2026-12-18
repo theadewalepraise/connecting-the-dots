@@ -59,6 +59,23 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <a href="https://selar.com/m/dr-detoun-ogwo3503987" target="_blank" rel="noopener noreferrer" aria-label="Selar Store (opens in a new tab)" className="text-gray-300 hover:text-brand-pink transition-colors duration-300 flex items-center gap-2 group">
+                  <svg aria-hidden="true" className="w-5 h-5 group-hover:-translate-y-1 transition-transform" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
+                    <path d="M5 8h14l1 13H4L5 8Z" />
+                    <path d="M9 9V6a3 3 0 0 1 6 0v3" />
+                  </svg>
+                  Selar Store
+                </a>
+              </li>
+              <li>
+                <a href="https://t.me/DrDets" target="_blank" rel="noopener noreferrer" aria-label="Telegram Community (opens in a new tab)" className="text-gray-300 hover:text-brand-pink transition-colors duration-300 flex items-center gap-2 group">
+                  <svg aria-hidden="true" className="w-5 h-5 group-hover:-translate-y-1 transition-transform" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
+                    <path d="M22 2 9 15M22 2l-8 20-5-7-7-5 20-8Z" />
+                  </svg>
+                  Telegram Community
+                </a>
+              </li>
+              <li>
                 <a href="mailto:drdets@yahoo.com" className="text-gray-300 hover:text-brand-pink transition-colors duration-300 flex items-center gap-2 group">
                   <svg className="w-5 h-5 group-hover:-translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                   Email Me
