@@ -84,12 +84,20 @@ export default function WorkAndImpact() {
               A practical workbook for students, graduates, and young people navigating career transitions.
               Identify your strengths, explore your options, and build a 30-day action plan.
             </p>
-            <a
-              href="https://selar.com/1h626775b0"
-              className="mt-5 inline-flex w-full items-center justify-center rounded-md bg-brand-blue px-5 py-3 text-center font-semibold text-brand-white transition hover:bg-[#001a33] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue sm:w-auto"
-            >
-              Get the handbook
-            </a>
+            <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a
+                href="https://compass.detounogwo.com"
+                className="inline-flex w-full items-center justify-center rounded-md bg-brand-blue px-5 py-3 text-center font-semibold text-brand-white transition hover:bg-[#001a33] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue sm:w-auto"
+              >
+                Explore Career Compass
+              </a>
+              <a
+                href="https://selar.com/1h626775b0"
+                className="inline-flex w-full items-center justify-center rounded-md border border-brand-blue px-5 py-3 text-center font-semibold text-brand-blue transition hover:bg-gray-50 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue sm:w-auto"
+              >
+                Get the handbook
+              </a>
+            </div>
           </div>
         </div>
       </section>
